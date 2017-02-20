@@ -1,5 +1,5 @@
 ```
-# ****General Mock Data Standards ****
+****General Mock Data Standards
 * All Keys should be lower cased
 * Multiple worded keys use underscore casing (ie. seller_id not sellerID)
 * All numeric mock IDs should be negative
