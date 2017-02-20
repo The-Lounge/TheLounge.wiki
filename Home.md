@@ -1,1 +1,1 @@
-Welcome to the AtYourService wiki!
+Welcome to the TheLounge wiki!
