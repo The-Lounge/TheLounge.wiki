@@ -10,5 +10,5 @@ Posting Control States
 user/:id                -returns a public view
 login                   -login view
 account                 -service provider view 
-search                  serch for posting
+search                  search for posting
 ```
