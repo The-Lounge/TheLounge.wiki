@@ -5,7 +5,7 @@
 4. All Objects in this file should reflect the json file name
   * ie Posting = posting.json or User = user.json
 5. All Dates should be in MM/DD/YY format with no leading zeros (ie 4/16/16 not 04/16/16)
-
+6. Double quotes should be used with all strings
 ***
 
 ## __Mock Data Standards__
