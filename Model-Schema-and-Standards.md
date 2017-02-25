@@ -38,7 +38,7 @@
     Image : String
     Date : String
     Tags: ArrayList of Strings
-    Skills : Arraylist of Strings
+    Skill : String
     Active : Boolean
   Used For:
     * Loading all the posts
