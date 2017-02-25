@@ -62,7 +62,7 @@
 ```
   Objects : Type
     ID : String
-    Type : String of Enum [Skill, systemConfigs, etc]
+    Type : String of Enum [systemConfigs, etc]
     Key : String
     Value : String
   Used For:
