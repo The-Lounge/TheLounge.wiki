@@ -19,7 +19,7 @@
     Email : String
     Name : Object
       {first_name, last_name}
-    Role : String of Enum[admin | moderator | seller | buyer]
+    Role : String of Enum[admin | moderator | student]
     Skills : Arraylist of Strings
     Status : String of Enum[active| banned| inactive | under_review]
     Tags: Arraylist of tag properties
