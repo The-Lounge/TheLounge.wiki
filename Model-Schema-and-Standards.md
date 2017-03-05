@@ -23,6 +23,7 @@
     Skills : Arraylist of Strings
     Status : String of Enum[active| banned| inactive | under_review]
     Tags: Arraylist of tag properties
+    Active: Boolean - indicates if user postings are visible
   Used For:
     * Loading a profile for a user
 ```
