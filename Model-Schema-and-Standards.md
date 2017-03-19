@@ -1,6 +1,6 @@
 ## __General Mock Data Standards__
 1. All Keys should be lower cased when usde in json
-2. Multiple worded keys use underscore casing (ie. seller_id not sellerID)
+2. Multiple worded keys use camel casing (ie. sellerId not sellerID or seller_id)
 3. All numeric mock IDs should be negative
 4. All Objects in this file should reflect the json file name
   * ie Posting = posting.json or User = user.json
