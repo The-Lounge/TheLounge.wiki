@@ -8,7 +8,7 @@ User
   
 Posting 
   GET /posting/user/:user_id            -return all posting for a user
-  GET /posting/user/:category_id        -return all posting by category
+  GET /posting/category/:category_id        -return all posting by category
   GET /posting/:id                      -return individual post by id
   GET /posting/user/user_id?sort=       -reutrn posting with sorted user id
   GET /posting/user/:caetgory_id?sort=  -return postings with sorted categories
