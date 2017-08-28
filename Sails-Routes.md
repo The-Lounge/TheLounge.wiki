@@ -7,11 +7,9 @@ User
   DELETE /user/:id              -deleting user
   
 Posting 
-  GET /posting/user/:user_id            -return all posting for a user
-  GET /posting/category/:category_id        -return all posting by category
   GET /posting/:id                      -return individual post by id
-  GET /posting/user/user_id?sort=       -reutrn posting with sorted user id
-  GET /posting/user/:caetgory_id?sort=  -return postings with sorted categories
+  GET /posting/user/:user_id/[:page]?sort=       -reutrn postings for a user
+  GET /posting/category/:category_id/[:page]?sort=  -return postings for a category
   POST /posting/                        -create a posting
   PUT /posting/                         -update a posting
   DELETE /posting/:id                   -delete a post
